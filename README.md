@@ -28,8 +28,23 @@ npm install
 npm run dev       # http://localhost:5173
 ```
 
+### 3. Website
+```bash
+cd website
+npm install
+npm run dev       # http://localhost:5174
+```
+
 Agar backend ka URL alag hai to `admin` aur `website` mein `.env` banao:
 `VITE_API_URL=https://your-api.com/api`
+
+## Website features (Myntra jaisa)
+- Header: logo, MEN / WOMEN / KIDS / SALE, search bar, Login, Wishlist, Bag (counts ke saath)
+- Home: hero banner, offers slider, shop by category, "Deals of the day" (50%+ off), "Best of the season"
+- Shop page: filters (gender, category, brand, price, discount), sort (discount, price, rating, new)
+- Product card: brand, name, price, MRP cut, "(40% OFF)", rating badge, wishlist heart
+- Product page: size selector, Add to bag, Wishlist, low stock message
+- Wishlist, Bag (qty change, remove, price details), address aur Place order (cash on delivery)
 - Admin: products mein brand, MRP, sizes, gender, rating; Orders page (status change); dashboard mein orders aur revenue
 
 ## API endpoints
