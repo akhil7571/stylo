@@ -1,12 +1,7 @@
-# Stylo: Myntra-style Fashion Store
+# Stylo: Fashion Store
 
 Teen parts:
 
-| Folder    | Kya hai                              | Port |
-|-----------|--------------------------------------|------|
-| `backend` | Node.js + Express + MongoDB REST API | 5000 |
-| `admin`   | Admin Panel (React + Vite)           | 5173 |
-| `website` | Customer Website (React + Vite)      | 5174 |
 
 ## Run karne ke steps
 
@@ -38,7 +33,7 @@ npm run dev       # http://localhost:5174
 Agar backend ka URL alag hai to `admin` aur `website` mein `.env` banao:
 `VITE_API_URL=https://your-api.com/api`
 
-## Website features (Myntra jaisa)
+## Website features
 - Header: logo, MEN / WOMEN / KIDS / SALE, search bar, Login, Wishlist, Bag (counts ke saath)
 - Home: hero banner, offers slider, shop by category, "Deals of the day" (50%+ off), "Best of the season"
 - Shop page: filters (gender, category, brand, price, discount), sort (discount, price, rating, new)
