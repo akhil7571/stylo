@@ -21,8 +21,17 @@ npm run seed      # optional: demo data + admin (admin@shop.com / admin123)
 npm run dev
 ```
 
+### 2. Admin Panel
+```bash
+cd admin
+npm install
+npm run dev       # http://localhost:5173
+```
+
 Agar backend ka URL alag hai to `admin` aur `website` mein `.env` banao:
 `VITE_API_URL=https://your-api.com/api`
+- Admin: products mein brand, MRP, sizes, gender, rating; Orders page (status change); dashboard mein orders aur revenue
+
 ## API endpoints
 
 | Feature   | Endpoints |
